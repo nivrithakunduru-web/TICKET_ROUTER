@@ -35,7 +35,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements-monitor.txt
 
-            - name: Run Evidently monitoring
+      - name: Run Evidently monitoring
         env:
           TICKETROUTER_API_URL: https://ticket-router-hpz2.onrender.com/api/tickets
         run: |
